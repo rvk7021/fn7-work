@@ -1,0 +1,21 @@
+.App {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  background-color: #ffffff;
+  font-family: 'Sora', sans-serif;
+}
+
+.main-content {
+  display: flex;
+  flex: 1;
+  margin-left: 80px; /* Sidebar width */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .main-content {
+    flex-direction: column;
+  }
+}
+
